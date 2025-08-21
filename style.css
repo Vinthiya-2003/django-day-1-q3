@@ -1,0 +1,29 @@
+/* quotes/static/quotes/css/style.css */
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url('../img/bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  color: #fff;
+}
+
+/* overlay for readability */
+main {
+  background: rgba(0,0,0,0.45);
+  padding: 30px;
+  border-radius: 8px;
+}
+
+.quote-box {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+/* make text readable on small screens */
+@media (max-width: 576px) {
+  .quote-box { padding: 20px; }
+  .display-6 { font-size: 1.5rem; }
+}
